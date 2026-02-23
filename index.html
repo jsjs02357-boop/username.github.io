@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Arizona Staff</title>
+<style>
+body{
+    background:#111;
+    color:white;
+    font-family:Arial;
+    text-align:center;
+    padding:50px;
+}
+button{
+    padding:15px 30px;
+    font-size:20px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🔥 Arizona Staff 🔥</h1>
+<p>IP сервера: 5.39.108.53:1369</p>
+
+<button onclick="copyIP()">Скопировать IP</button>
+
+<script>
+function copyIP(){
+    navigator.clipboard.writeText("5.39.108.53:1369");
+    alert("IP скопирован!");
+}
+</script>
+
+</body>
+</html>
